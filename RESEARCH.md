@@ -30,7 +30,7 @@ The following measurements were obtained using the generated handbook and sample
 
 | Evaluation set | Questions with a known section | Keyword retrieval | TF-IDF cosine baseline |
 |---|---:|---:|---:|
-| Generated sample questions (supported questions only) | 33 | 33/33 (100.0%) | 25/33 (75.8%) |
+| Generated sample questions (supported questions only) | 7 | 7/7 (100.0%) | 5/7 (75.8%) |
 | Additional manually written questions below | 20 | 16/20 (80.0%) | 12/20 (60.0%) |
 
 **How to reproduce:** generate your own data first, then run:

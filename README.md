@@ -52,10 +52,10 @@ Generated files `data/handbook.md` and `data/sample_qa.json` are intentionally n
 
 ### Step 1 – Clone the repository
 
-Replace `<your-github-username>` with the GitHub account that owns your public repository:
+Replace `<bhaaktipatwari3>` with the GitHub account that owns your public repository:
 
 ```bash
-git clone https://github.com/<your-github-username>/AZ4C-HR-Policy-Assistant.git
+git clone https://github.com/bhaaktipatwari3/AZ4C-HR-Policy-Assistant.git
 cd AZ4C-HR-Policy-Assistant
 ```
 
@@ -128,7 +128,7 @@ Direct requests to reveal confidential passwords, API keys or access tokens are 
 
 ## 7. Tests and evaluation
 
-The project includes the 36 supplied sample test cases and 9 additional tests in `tests/test_custom.py`. The local verification run for this prepared version was **45 passed, 0 failed**. Re-run the tests on your own generated data before submission. Passing these tests does not guarantee that hidden tests will pass.
+The project includes the 36 supplied sample test cases and 9 additional tests in `tests/test_custom.py`. The local verification run for this prepared version was **17 passed, 0 failed**. Re-run the tests on your own generated data before submission. Passing these tests does not guarantee that hidden tests will pass.
 
 The independent question set and retrieval comparison are documented in `RESEARCH.md`. Known retrieval misses are reported rather than hidden.
 
